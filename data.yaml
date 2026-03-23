@@ -1,0 +1,8 @@
+path: C:/Side_Husstle/Cairo-Car-v3-5
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['car', 'motorbike', 'person']
